@@ -1,0 +1,14 @@
+{
+  "name": "jobkottu-backend",
+  "version": "1.0.0",
+  "description": "Scrapes job notifications from multiple websites and writes them to Firestore, free of charge via GitHub Actions",
+  "main": "src/scraper.js",
+  "scripts": {
+    "scrape-once": "node src/scraper.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "firebase-admin": "^12.1.1"
+  }
+}
